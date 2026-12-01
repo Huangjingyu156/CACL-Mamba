@@ -71,8 +71,6 @@ python main.py --train --model_name caclmamba
 
 Use `--gpu 0` and `--device cuda` to override the configured device selection. `--dataset_root` and `--save_dir` override their configured paths. The script prints training, validation, and test metrics for each epoch and writes `metrics.csv` locally. It saves the best checkpoint by validation F1 at `results/lmvd_caclmamba/<run_name>/<epoch>_best.pt` and final metrics at `results/lmvd_caclmamba_<run_name>_best_val.txt`.
 
-The preserved loop evaluates the test split at every epoch, while checkpoint selection uses validation F1. Review that existing protocol before using its scores for a strict final-only test report.
-
 `main.py` always passes the 128-audio/465-visual dimensions from `config.yaml` to `CACLMamba`. The class constructor retains older generic defaults; direct instantiation should also pass the LMVD dimensions explicitly.
 
 ## Evaluation
