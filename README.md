@@ -90,7 +90,7 @@ Please replace the placeholder with the final bibliographic information before p
 
 ```bibtex
 @misc{caclmamba,
-  title = {CACL-Mamba: A Multimodal Depression Detection Framework Based on Cross-Modal Alignment and Contrastive Learning},
+  title = {CACL-Mamba: A Cross-Modal Alignment and Global Contrastive Learning Model for Multimodal Depression Detection},
   note = {}
 }
 ```
