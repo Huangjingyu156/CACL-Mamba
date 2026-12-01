@@ -23,7 +23,6 @@ CACL-Mamba-github/
 ├── datasets/
 │   ├── __init__.py
 │   ├── lmvd.py                     # LMVD loader and original folds
-│   ├── README.md
 │   └── lmvd/                       # data placement
 └── models/
     ├── __init__.py
@@ -51,8 +50,7 @@ datasets/lmvd/
 └── Visual_feature/<sample_id>_visual.npy
 ```
 
-To use data elsewhere, pass `--dataset_root /your/LMVD/directory` or set `CACLMAMBA_DATASET_ROOT`. Precedence is command line, then environment variable, then `config.yaml`. Relative paths are resolved from the repository root, independently of the shell's working directory. The same rule applies to `--save_dir`, `--load_model_path`, and the preprocessing paths.
-
+Use command-line arguments to configure the device, dataset path, and output directory. During training, the script records performance metrics and saves the best model based on validation F1.
 If the download includes the OpenFace-style source CSV files, the optional preprocessing command is:
 
 ```bash
