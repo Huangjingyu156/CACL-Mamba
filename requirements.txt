@@ -1,0 +1,11 @@
+# Versions used for the completed Python 3.10 / CUDA 11.8 run.
+torch==2.1.1
+numpy==1.26.2
+speechbrain==1.0.2
+mamba-ssm==1.2.0.post1
+# Select a build compatible with the chosen PyTorch and CUDA versions.
+causal-conv1d==1.2.0.post1
+PyYAML==6.0.3
+tqdm==4.67.3
+pandas==2.3.3
+scikit-learn==1.7.2

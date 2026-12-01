@@ -1,0 +1,24 @@
+model_name: caclmamba
+dataset: lmvd
+dataset_root: datasets/lmvd
+train: false
+epochs: 80
+batch_size: 16
+learning_rate: 0.0001
+save_dir: results
+gpu: "0"
+device: ["cuda"]
+scheduler: true
+cl_alpha: 0.1
+cl_temp: 0.1
+
+caclmamba:
+  audio_input_size: 128
+  video_input_size: 465
+  mm_input_size: 256
+  mm_output_sizes: [256]
+  dropout: 0.1
+  mamba_config:
+    d_state: 16
+    expand: 4
+    d_conv: 4
