@@ -50,9 +50,6 @@ datasets/lmvd/
 └── Visual_feature/<sample_id>_visual.npy
 ```
 
-Use command-line arguments to configure the device, dataset path, and output directory. During training, the script records performance metrics and saves the best model based on validation F1.
-If the download includes the OpenFace-style source CSV files, the optional preprocessing command is:
-
 ```bash
 python process_lmvd_visual_features.py
 ```
