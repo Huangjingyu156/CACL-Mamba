@@ -1,6 +1,6 @@
 # CACL-Mamba
 
-**Manuscript:** *CACL-Mamba: A Multimodal Depression Detection Framework Based on Cross-Modal Alignment and Contrastive Learning*
+**Manuscript:** *CACL-Mamba: A Cross-Modal Alignment and Global Contrastive Learning Model for Multimodal Depression Detection*
 
 ## Overview
 
